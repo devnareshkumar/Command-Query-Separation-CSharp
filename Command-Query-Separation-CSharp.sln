@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WithCQS", "WithCQS\WithCQS.csproj", "{F2E80CFF-E60A-5490-902A-7FD0FB54E3F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WithoutCQS", "WithoutCQS\WithoutCQS.csproj", "{880C8DEE-BB87-D141-F3E0-2F8AD4E300F9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F2E80CFF-E60A-5490-902A-7FD0FB54E3F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2E80CFF-E60A-5490-902A-7FD0FB54E3F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2E80CFF-E60A-5490-902A-7FD0FB54E3F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2E80CFF-E60A-5490-902A-7FD0FB54E3F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{880C8DEE-BB87-D141-F3E0-2F8AD4E300F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{880C8DEE-BB87-D141-F3E0-2F8AD4E300F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{880C8DEE-BB87-D141-F3E0-2F8AD4E300F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{880C8DEE-BB87-D141-F3E0-2F8AD4E300F9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {133D5CA9-8680-4680-B27C-0910C9AD741F}
+	EndGlobalSection
+EndGlobal
